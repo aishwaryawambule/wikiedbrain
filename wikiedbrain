@@ -1,0 +1,6 @@
+#!/usr/bin/env sh
+set -eu
+
+# Repo-local launcher so you can run: ./wikiedbrain <subcommand> ...
+exec python3 "$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)/wikied_cli.py" "$@"
+
