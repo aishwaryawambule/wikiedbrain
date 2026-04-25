@@ -17,7 +17,7 @@ def main(argv: list[str]) -> int:
     )
     parser.add_argument(
         "--model",
-        default=os.environ.get("OLLAMA_MODEL", "gemma2:2b"),
+        default=os.environ.get("OLLAMA_MODEL", "gemma4:latest"),
         help="Ollama model name (default: %(default)s, env: OLLAMA_MODEL)",
     )
     parser.add_argument(

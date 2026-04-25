@@ -11,11 +11,11 @@ When answering questions:
 ## Components
 All pages (auto-generated):
 - [[decision-log|🧠 Nexus – Design Decisions Log]]: This document tracks key architectural and product decisions made at Nexus.
+- [[decisions|Decisions]]: Auto-created placeholder page (via `wikiedbrain lint --fix`) because other wiki pages link here.
 - [[how_we_work|How we work (The Unwritten Rules)]]
 - [[local_dev_troubleshooting_002|Runbook: Local Dev Troubleshooting 002]]
 - [[meeting-notes-2026-02-05|Meeting Notes 2026-02-05 (Core Platform #001)]]
 - [[project-roadmap|Project Roadmap: Q2 & Q3 2026]]
-- [[sample-003-adr-draft-003|ADR Draft 003: Data Storage Choice]]
 - [[sample-003-adr-draft-003-data-storage-choice|ADR Draft 003: Data Storage Choice]]
 - [[setup_guide|The "Get My Machine Ready" Guide]]
 - [[start-here|Start Here]]
@@ -33,7 +33,7 @@ All pages (auto-generated):
 3. Queries start from this index and drill into linked pages.
 
 ## Notes
-- Last full ingest reflected here: 2026-04-25.
+- Last full ingest reflected here: 2026-04-26.
 
 ## Related Pages
 - [[log]]
